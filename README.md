@@ -11,6 +11,8 @@ Artefacts related to the proofs of the rigidity of General Relativity and the Sh
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
 </ul>
 
+Complete research artefacts (too large for Github) are available on request to bruce.a.bassett@gmail.com. 
+
 
 <p align="center">
   <img src="SFC_Research_Setbacks_v001.png" width="500">
