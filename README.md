@@ -3,10 +3,10 @@
 </p>
 
 # Shear-Free-Conjecture
-Artefacts related to the proofs of the rigidity of General Relativity and the Shear Free Conjecture
+Artefacts related to the proofs of the rigidity of General Relativity and the Shear Free Conjecture published in the paper ....
 
 <ul>
-  <li><a href="paper.pdf">Research Paper (PDF)</a></li>
+  <li><a href="">Research Paper (PDF)</a></li>
   <li><a href="Shearfree_fold_and_no_fold_general_FINAL.pdf"> General Proofs (fold and integrability; pdf) </a></li>
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
 </ul>
