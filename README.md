@@ -19,7 +19,7 @@ Lean Verification
 </ul>
 
 <h3>
-Proof Animation
+Chronological Research Animation
 </h3>
 
 <p align="center">
