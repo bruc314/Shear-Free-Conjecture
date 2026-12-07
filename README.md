@@ -13,5 +13,5 @@ Artefacts related to the proofs of the Shear Free Conjecture; "General Relativit
 </ul>
 
 <p align="center">
-  <img src="SFC_Research_Setbacks_v001.png" width="500">
+  <img src="SFC_Research_History_animated.gif" width="500">
 </p>
