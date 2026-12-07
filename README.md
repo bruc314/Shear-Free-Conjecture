@@ -12,6 +12,16 @@ Artefacts related to the proofs of the Shear Free Conjecture; "General Relativit
   <li><a href = "https://github.com/bruc314/Shear-Free-Conjecture/releases/download/artefacts/SFC_Public_Research_Artefacts_v001_FINAL.zip"> Complete research artefacts (zip)</a> </li>
 </ul>
 
-<p align="center">
+An animated, proof-centred visualisation of the research process, tracing the evolution of 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.<p align="center">
   <img src="SFC_Research_History_animated.gif" width="500">
 </p>
+<p><strong>Colour key:</strong></p>
+
+<ul>
+  <li>🔵 <strong>Blue</strong> – Contributions specific to the no-fold proof.</li>
+  <li>🟢 <strong>Green</strong> – Contributions shared by both proofs.</li>
+  <li>🟡 <strong>Gold</strong> – Contributions specific to the fold proof.</li>
+  <li>🔴 <strong>Red</strong> – Failed approaches, dead ends and setbacks.</li>
+  <li>⚪ <strong>Grey</strong> – Other research investigations and archival records.</li>
+  <li>⚫ <strong>Black</strong> – The central theorem.</li>
+</ul>
