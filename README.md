@@ -8,9 +8,15 @@ Artefacts related to the proofs of the Shear Free Conjecture; "General Relativit
 <ul>
   <li><a href="">Research Paper (arxiv link)</a></li>
   <li><a href="Shearfree_fold_and_no_fold_general_FINAL.pdf"> General Proofs (fold and integrability; pdf) </a></li>
-  <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
-  <li><a href = "https://github.com/bruc314/Shear-Free-Conjecture/releases/download/artefacts/SFC_Public_Research_Artefacts_v001_FINAL.zip"> Complete research artefacts (zip)</a> </li>
+  <li><a href = "L.zip"> Complete research artefacts (zip)</a> </li>
 </ul>
+
+<h2>
+Lean Verification
+</h2>
+<ul>
+  <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
+</ul>ul>
 
 An animated, proof-centred visualisation of the research process, where distance from the center (the proofs) measures utility of a given piece of work (represented as a single point with links to related work). This traces the evolution over the 5 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.<p align="center">
   <img src="SFC_Research_History_animated.gif" width="500">
