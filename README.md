@@ -11,16 +11,22 @@ Artefacts related to the proofs of the Shear Free Conjecture; "General Relativit
   <li><a href = "L.zip"> Complete research artefacts (zip)</a> </li>
 </ul>
 
-<h2>
+<h3>
 Lean Verification
-</h2>
+</h3>
 <ul>
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
-</ul>ul>
+</ul>
 
-An animated, proof-centred visualisation of the research process, where distance from the center (the proofs) measures utility of a given piece of work (represented as a single point with links to related work). This traces the evolution over the 5 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.<p align="center">
+<h3>
+Proof Animation
+</h3>
+
+<p align="center">
   <img src="SFC_Research_History_animated.gif" width="500">
 </p>
+An animated, proof-centred visualisation of the research process, where distance from the center (the proofs) measures utility of a given piece of work (represented as a single point with links to related work). This traces the evolution over the 5 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.
+
 <p><strong>Colour key:</strong></p>
 
 <ul>
