@@ -25,7 +25,7 @@ Chronological Research Animation
 <p align="center">
   <img src="SFC_Research_History_animated.gif" width="500">
 </p>
-An animated, proof-centred visualisation of the research process, where distance from the center (the proofs) measures utility of a given piece of work (represented as a single point with links to related work). This traces the evolution over the 5 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.
+A chronological proof-centred visualisation of the research process showing the lead up to the first proof on 28 November 2026. Here the closer a point is the center the more valuable it is for the eventual proofs. Each point represents a document proof attempt or piece of work. This traces the evolution over the 5 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.
 
 <p><strong>Colour key:</strong></p>
 
