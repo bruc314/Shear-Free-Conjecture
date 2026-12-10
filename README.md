@@ -19,6 +19,8 @@ Lean Verification
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
 </ul>
 
+<a href="../../releases">Timestamped Research Releases</a>
+
 <h3>
 Chronological Research Animation
 </h3>
