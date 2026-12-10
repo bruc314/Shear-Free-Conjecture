@@ -8,7 +8,7 @@ Artefacts related to the paper "General Relativity is Rigid" by Bruce A. Bassett
 <ul>
   <li><a href="">Research Paper (arxiv link)</a></li>
   <li><a href="Shearfree_fold_and_no_fold_general_FINAL.pdf"> General Proofs (fold and integrability; pdf) </a></li>
-  <li><a href="Shearfree.pdf"> Perturbative Rigidity Proofs </a></li>
+  <li><a href="Shearfree_perturbative_rigidity.pdf"> Perturbative Rigidity Proofs </a></li>
   <li><a href = "L.zip"> Complete research artefacts (zip)</a> </li>
 </ul>
 
