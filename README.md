@@ -19,7 +19,6 @@ Lean Verification
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
 </ul>
 
-<a href="../../releases">Timestamped Research Releases</a>
 
 <h3>
 Chronological Research Animation
@@ -40,3 +39,10 @@ A chronological proof-centred visualisation of the research evolution showing th
   <li>⚪ <strong>Grey</strong> – Other research investigations and archival records.</li>
   <li>⚪ <strong>Center</strong> – The main proofs of the conjecture</li>
 </ul>
+
+<h4>
+  Timestamped Snapshot
+</h4>
+<a href="../../releases">Timestamped Research Releases</a>
+
+
