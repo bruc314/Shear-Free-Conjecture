@@ -7,7 +7,7 @@ Artefacts related to the paper "General Relativity is Rigid" by Bruce A. Bassett
  regarding proof of the Shear Free Conjecture.  
 <ul>
   <li><a href="Shearfree_v10.pdf">Paper: General Relativity is Rigid (pdf)</a></li>
-  <li><a href="Shearfree_perturbative_rigidity.pdf"> Perturbative Rigidity Proof (partial proof 1) </a></li>
+  <li><a href="Shearfree_perturbative_rigidity.pdf"> All-orders perturbative rigidity proof (partial proof 1) </a></li>
   <li><a href="Shearfree_fold_and_no_fold_general_FINAL.pdf"> Proofs 2 and 3 (fold and integrability; pdf) </a></li>
   <li><a href="SFC_Circulation_Supplement_v005.pdf"> Proof 4 (circulation; pdf) </a></li>
   <li><a href = "SFC_Proof_Verification_artefacts_v002.zip"> Research code artefacts (zip)</a> </li>
