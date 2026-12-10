@@ -3,7 +3,7 @@
 </p>
 
 # Shear-Free-Conjecture
-Artefacts related to the paper "General Relativity is Rigid" by Bruce A. Bassett (2026) 
+Artefacts related to the paper "General Relativity is Rigid" by Bruce A. Bassett (10 December 2026) 
  regarding proof of the Shear Free Conjecture.  
 <ul>
   <li><a href="Shearfree_v10.pdf">Paper: General Relativity is Rigid (pdf)</a></li>
