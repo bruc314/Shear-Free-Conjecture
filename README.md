@@ -27,7 +27,7 @@ Chronological Research Animation
 <p align="center">
   <img src="SFC_Research_History_2x_v004.gif" width="750">
 </p>
-A chronological proof-centred visualisation of the research evolution showing the lead up to the three general proofs from 29th November-8 December 2026. The closer a point is the center the more important it is for the eventual proofs. Each point represents a document proof attempt or piece of work. This traces the evolution over the 6 weeks of the project of the 47 distinct strategies over time and showing how different lines of investigation were abandoned, merged or ultimately converged on a proof of the Shear-Free Conjecture.
+A chronological proof-centred visualisation of the research evolution showing the lead up to the three general proofs from 29th November-8 December 2026. The closer a point is to the center the more important it is for the eventual proofs. Each point represents a documented proof attempt or concrete piece of work. This visualisation traces the evolution of the 47 distinct strategies over the 6 weeks of the project, showing how different lines of investigation were abandoned, merged and extended, ultimately creating three separate proofs of the Shear-Free Conjecture.
 
 <p><strong>Colour key:</strong></p>
 
