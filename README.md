@@ -17,6 +17,7 @@ Lean Verification
 </h3>
 <ul>
   <li><a href="SFC_Lean_v015.zip">Lean Verification Files (ZIP)</a></li>
+  <li><a href = "https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000081&version=1"> Independent Verification of our Lean code (Palomar) </li>
 </ul>
 
 
